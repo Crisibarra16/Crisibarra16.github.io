@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Raleway:wght@300;500;700&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #ffe6f0, #e6f0ff);
+  color: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.cv-wrapper {
+  max-width: 850px;
+  width: 100%;
+  background: #fff;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra todo el contenido */
+}
+
+/* Encabezado */
+.cv-header {
+  background: linear-gradient(135deg, #ffb6c1, #d8b5ff);
+  padding: 40px 20px;
+  color: #fff;
+  width: 100%;
+}
+
+.foto-perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.cv-header h1 {
+  margin: 10px 0 5px;
+  font-size: 2.5em;
+}
+
+.cv-header h2 {
+  font-weight: 400;
+  font-size: 1.4em;
+  margin-bottom: 15px;
+}
+
+.contacto p {
+  margin: 5px 0;
+}
+
+.contacto a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contacto a:hover {
+  text-decoration: underline;
+}
+
+/* Secciones centradas */
+.seccion {
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra el contenido de cada sección */
+  text-align: center;
+}
+
+.seccion h3 {
+  color: #d36fa6;
+  margin-bottom: 15px;
+  font-size: 1.6em;
+  border-bottom: 2px solid #f7c4e0;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Tarjetas centradas */
+.card {
+  background: #fff8fb;
+  border-left: 5px solid #d36fa6;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  width: 90%;
+  text-align: center; /* centra contenido de tarjetas */
+}
+
+.card h4 {
+  margin: 0;
+  color: #8e44ad;
+}
+
+.fecha {
+  font-size: 0.9em;
+  color: #777;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.card li::before {
+  content: "✿ ";
+  color: #d36fa6;
+  font-weight: bold;
+}
+
+/* Habilidades centradas */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centra las habilidades */
+  gap: 10px;
+}
+
+.skill {
+  background: #ffe0ec;
+  color: #8e44ad;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.95em;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Iconos en footer */
+footer a.footer-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s, color 0.3s;
+  color: inherit; /* hereda color inicial */
+}
+
+footer a.footer-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor; /* toma color del enlace */
+}
+
+/* Colores iniciales */
+footer a.footer-icon.github-icon {
+  color: #333;
+}
+
+footer a.footer-icon.linkedin-icon {
+  color: #0A66C2;
+}
+
+/* Efecto hover */
+footer a.footer-icon:hover {
+  transform: scale(1.2);
+}
+
+footer a.footer-icon.github-icon:hover {
+  color: #000;
+}
+
+footer a.footer-icon.linkedin-icon:hover {
+  color: #004182;
+}
+
